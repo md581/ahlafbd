@@ -1,0 +1,6 @@
+{
+  "name": "AHLAF Luxury Fashion",
+  "description": "AHLAF is a premium Bangladeshi fashion brand dedicated to transforming shopping into an experience through quality, elegance, and modern fashion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
